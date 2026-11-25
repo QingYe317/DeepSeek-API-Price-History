@@ -1,0 +1,12 @@
+# 工作目录与生成脚本
+.workbuddy/
+.DeepSeek_API_价格调整历史.ref/
+
+# Office 临时文件
+~$*
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
